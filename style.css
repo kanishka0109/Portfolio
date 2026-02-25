@@ -1,0 +1,155 @@
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #111;
+  background: #fafafa;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 40px; 
+}
+
+
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(250, 250, 250, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #eaeaea;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  font-size: 14px;
+}
+
+
+.hero {
+  padding: 84px 0 42px;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  color: #444;
+  font-size: 14px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(36px, 6vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 12px 0 16px;
+  color: #444;
+}
+
+.lead {
+  max-width: 100%;
+  margin: 0 0 18px;
+}
+
+.social {
+  display: flex;
+  gap: 14px;
+  font-size: 14px;
+  color: #222;
+}
+
+
+.section {
+  padding: 52px 0;
+  border-top: 1px solid #eaeaea;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.text { max-width: 100%; }
+
+.muted { color: #666; }
+
+.stack {
+  display: grid;
+  gap: 16px;
+}
+
+.item {
+  padding: 18px;
+  border: 1px solid #eaeaea;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.item-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.item h3 { margin: 0; font-size: 16px; }
+
+.item ul { margin: 10px 0 0; padding-left: 18px; }
+
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  padding: 18px;
+  border: 1px solid #eaeaea;
+  border-radius: 14px;
+  background: #fff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.card h3 { margin: 0 0 6px; }
+.links { margin-top: 12px; display: flex; gap: 14px; font-size: 14px; }
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 28px 0;
+  border-top: 1px solid #eaeaea;
+}
+
+/* ---------- Responsive ---------- */
+@media (min-width: 768px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
